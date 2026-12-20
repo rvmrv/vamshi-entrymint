@@ -23,3 +23,7 @@ Open http://127.0.0.1:8080. Tests rebuild the client. Deploy dist as a static si
 ## Scope
 
 The access indicator is illustrative. There is no protected service or transferable asset. Roles are simulated, with no wallet or external network. State clears on reload. Use sample data only. Independent AI-assisted portfolio work without a third-party audit. Do not use for real funds or protected records.
+
+## Practical walkthrough
+
+Issue a pass, try to transfer it, revoke and reissue. Compare the token numbers. Only the curator can mint or revoke. Passes stay with their holder and replacement IDs increase. Export the event log as JSON before resetting the session.
