@@ -1,0 +1,1 @@
+export const catalog=[["member-pass","MemberPass","NFT membership","Issue, check and revoke non-transferable ERC-721 passes for a members-only space.","The access indicator is illustrative. There is no protected service or transferable asset."]];
