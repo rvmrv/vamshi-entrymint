@@ -27,3 +27,7 @@ The access indicator is illustrative. There is no protected service or transfera
 ## Practical walkthrough
 
 Issue a pass, try to transfer it, revoke and reissue. Compare the token numbers. Only the curator can mint or revoke. Passes stay with their holder and replacement IDs increase. Export the event log as JSON before resetting the session.
+
+## Continuous checks
+
+[Verification runs](https://github.com/rvmrv/vamshi-entrymint/actions/workflows/verify.yml) test this repository on changes and check the public deployment daily.
